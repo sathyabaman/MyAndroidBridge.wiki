@@ -1,5 +1,3 @@
-Welcome to the MyAndroidBridge wiki!
-
 
 How to use
 
